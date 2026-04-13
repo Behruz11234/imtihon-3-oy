@@ -1,4 +1,4 @@
-console.log(komilov.behruz);
+// console.log(komilov.behruz);
 
 
 
