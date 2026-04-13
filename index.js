@@ -1,3 +1,7 @@
+console.log(komilov.behruz);
+
+
+
 // 1-masala
 //  function rearrange(arr) {
 //   let sorted = [...arr].sort((a, b) => b - a);
@@ -36,7 +40,7 @@
 //   return str.repeat(n);
 // }
 
-// console.log(multiString("salom", 3 )); 
+// console.log(multiString("salom", 5 )); 
  
 
 //  5-masala  
@@ -49,19 +53,3 @@
 // let arr2 = [4, 5, 6, 7, 8];
 
 // console.log(findCommonElements(arr1, arr2,));
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
